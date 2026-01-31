@@ -1,0 +1,14 @@
+# Виртуальное окружение
+venv/
+.venv/
+
+# Кэш питона
+__pycache__/
+*.py[cod]
+
+# Секретные файлы (САМОЕ ВАЖНОЕ)
+credentials.json
+.env
+
+# Настройки IDE (Pycharm)
+.idea/
